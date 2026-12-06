@@ -47,11 +47,6 @@
 | 24. 機械科物料管理系統 | 登記耗材領用與補貨，追蹤器材借出及歸還。 | <https://lrw-crypto.github.io/materials/> |
 | 25. 機械科實習工場場地管理 | 登記工場使用、場地借用與鑰匙借還。 | <https://lrw-crypto.github.io/-mechanical/> |
 
-## 電機專題
-
-| 作品 | 用途 | 網址 |
-|---|---|---|
-| 26. ECG 心電波形監測 | 透過 USB 接收 ESP32 與 AD8232 的量測資料，在電腦上顯示心電波形。 | <https://cyt950413.github.io/ecg-monitor/> |
 
 ## 同一專案的其他入口
 
@@ -64,4 +59,3 @@
 | 土木與建築群查詢 | 查詢土木與建築群甄選資料。 | <https://lrw-crypto.github.io/115/PP.html> |
 | 草商探索趣 3D 地圖 | 從資料迷霧之島專案進入校園探索地圖。 | <https://lrw-crypto.github.io/ttvs/explore/> |
 | 輔導寺 3D 導覽 | 瀏覽庭院場景。 | <https://lrw-crypto.github.io/xinan-garden-2026/showcase.html> |
-| ECG 量測介面 v2 | 開啟心電量測的第二版介面。 | <https://cyt950413.github.io/ecg-monitor/222/v2/> |
