@@ -38,7 +38,7 @@
 | 作品 | 用途 | 網址 |
 |---|---|---|
 | 19. 草商探索趣 | 透過科別任務與探索護照，認識草屯商工各科。 | <https://lrw-crypto.github.io/115/> |
-| 20. 資處萌萌冒險：資料迷霧之島 | 在角色扮演遊戲中解謎，體驗資料整理、程式邏輯與試算表應用。 | <https://lrw-crypto.github.io/ttvs/> |
+| 20. 草商探索趣 3D 校園（霓虹魔法版） | 從 11 個角色選一位，在 3D 校園認識各科、完成小任務收集金幣，領取探索證書。 | <https://lrw-crypto.github.io/ttvs/> |
 | 21. Skyfence 無人機足球 | 在瀏覽器中操控無人機，體驗 3 對 3 足球賽。 | <https://lrw-crypto.github.io/skyfence/> |
 | 22. 輔導寺（祈福小院專案） | 進入 3D 庭院祈福、放鬆與互動。 | <https://lrw-crypto.github.io/xinan-garden-2026/> |
 
@@ -60,5 +60,4 @@
 | 外語群英語類查詢 | 查詢外語群英語類甄選資料。 | <https://lrw-crypto.github.io/115/EE.html> |
 | 機械群查詢 | 查詢機械群甄選資料。 | <https://lrw-crypto.github.io/115/MM.html> |
 | 土木與建築群查詢 | 查詢土木與建築群甄選資料。 | <https://lrw-crypto.github.io/115/PP.html> |
-| 草商探索趣 3D 地圖 | 從資料迷霧之島專案進入校園探索地圖。 | <https://lrw-crypto.github.io/ttvs/explore/> |
 | 輔導寺 3D 導覽 | 瀏覽庭院場景。 | <https://lrw-crypto.github.io/xinan-garden-2026/showcase.html> |
