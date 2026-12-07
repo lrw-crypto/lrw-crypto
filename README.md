@@ -4,20 +4,23 @@
 
 ## 考試與課程練習
 
+
 | 作品 | 用途 | 網址 |
 |---|---|---|
-| 1. 116 統測刷題入口 | 選擇科目，開始練習、模擬考或複習錯題。 | <https://lrw-crypto.github.io/116go/> |
-| 2. 國文刷題站 | 練習統測國文，搭配白話語譯與重點字詞。 | <https://lrw-crypto.github.io/chinese/> |
-| 3. 英文刷題站 | 練習統測英文，透過中譯、單字和解析檢討錯題。 | <https://lrw-crypto.github.io/english/> |
-| 4. 數學 B／C 刷題站 | 依考科練習模擬題，查看詳解並整理錯題。 | <https://lrw-crypto.github.io/testmath/> |
-| 5. 會計學刷題站 | 依單元練習商管群專二會計題目，查看解題步驟。 | <https://lrw-crypto.github.io/Accounting/> |
-| 6. 數位科技概論刷題站 | 練習數位科技概論考題。 | <https://lrw-crypto.github.io/Digital/> |
-| 7. 商業概論刷題站 | 練習商業概論考題。 | <https://lrw-crypto.github.io/Business/> |
-| 8. 經濟學刷題站 | 練習經濟學考題。 | <https://lrw-crypto.github.io/economy/> |
-| 9. 物理刷題站 | 依技高物理 B 上冊章節練習，整理錯題。 | <https://lrw-crypto.github.io/physics/> |
-| 10. 基本電學刷題站 | 依章節練習基本電學，可重做錯題或下載練習卷。 | <https://lrw-crypto.github.io/ee/> |
-| 11. 警專刷題站 | 切換科目練習警專歷屆試題，也能整卷作答。 | <https://lrw-crypto.github.io/police/> |
-| 12. 微分挑戰島 | 透過四座單元島，練習極限、導數、微分公式與應用。 | <https://lrw-crypto.github.io/math/> |
+| 1. 統測歷屆數學刷題王A+B+C | 練習統測歷屆數學試題，熟悉考試題型並加強解題能力。 | <https://lrw-crypto.github.io/116math/> |
+| 2. 116 統測刷題入口 | 選擇科目，開始練習、模擬考或複習錯題。 | <https://lrw-crypto.github.io/116go/> |
+| 3. 國文刷題站 | 練習統測國文，搭配白話語譯與重點字詞。 | <https://lrw-crypto.github.io/chinese/> |
+| 4. 英文刷題站 | 練習統測英文，透過中譯、單字和解析檢討錯題。 | <https://lrw-crypto.github.io/english/> |
+| 5. 數學 B／C 刷題站 | 依考科練習模擬題，查看詳解並整理錯題。 | <https://lrw-crypto.github.io/testmath/> |
+| 6. 會計學刷題站 | 依單元練習商管群專二會計題目，查看解題步驟。 | <https://lrw-crypto.github.io/Accounting/> |
+| 7. 數位科技概論刷題站 | 練習數位科技概論考題。 | <https://lrw-crypto.github.io/Digital/> |
+| 8. 商業概論刷題站 | 練習商業概論考題。 | <https://lrw-crypto.github.io/Business/> |
+| 9. 經濟學刷題站 | 練習經濟學考題。 | <https://lrw-crypto.github.io/economy/> |
+| 10. 物理刷題站 | 依技高物理 B 上冊章節練習，整理錯題。 | <https://lrw-crypto.github.io/physics/> |
+| 11. 基本電學刷題站 | 依章節練習基本電學，可重做錯題或下載練習卷。 | <https://lrw-crypto.github.io/ee/> |
+| 12. 警專刷題站 | 切換科目練習警專歷屆試題，也能整卷作答。 | <https://lrw-crypto.github.io/police/> |
+| 13. 微分挑戰島 | 透過四座單元島，練習極限、導數、微分公式與應用。 | <https://lrw-crypto.github.io/math/> |
+
 
 ## 升學與學習歷程
 
