@@ -49,7 +49,7 @@
 
 | 作品 | 用途 | 網址 |
 |---|---|---|
-| 小論文批改室 | 老師用的批改室分商業類、工程技術類、英文寫作類：貼上學生小論文的任一節，依全國小論文比賽評審要點產出優點、問題與改法和修訂對照，可下載 PDF 給學生。學生用的小論文引導室也分商業類、工程技術類，照特優寫作公式和評分項目一步一步寫。使用說明見 [essay 倉庫](https://github.com/lrw-crypto/essay)。 | <https://lrw-crypto.github.io/essay/> |
+| 小論文批改室 | 老師用的批改室分商業類、工程技術類、英文寫作類：貼上學生小論文的任一節，依全國小論文比賽評審要點產出優點、問題與改法和修訂對照，可下載 PDF 給學生。學生用的小論文引導室也分商業類、工程技術類、英文寫作類，照特優寫作公式和評分項目一步一步寫。使用說明見 [essay 倉庫](https://github.com/lrw-crypto/essay)。 | <https://lrw-crypto.github.io/essay/> |
 
 ## 同一專案的其他入口
 
@@ -76,3 +76,4 @@
 | 小論文批改室（英文寫作類） | 小論文批改室 | 英文小論文批改，回饋用中文說明，修訂對照保留學生原本的英文程度；貼上就先做格式快篩，附 464 篇英文寫作類得獎作品統計與特優寫作公式。 | <https://lrw-crypto.github.io/essay/english/> |
 | 小論文引導室（商業類・學生用） | 小論文批改室 | 依特優作品整理的寫作公式，一步一步寫出六大段落並自我檢查，組成草稿交給老師批改。 | <https://lrw-crypto.github.io/essay/guide/> |
 | 小論文引導室（工程技術類・學生用） | 小論文批改室 | 從批改室的評分項目回推：作品做完後先盤點測試數據，再依研究方法、結果、結論、前言、文獻的順序寫，附特優作品範例與自我檢查。 | <https://lrw-crypto.github.io/essay/guide/engineering/> |
+| 小論文引導室（英文寫作類・學生用） | 小論文批改室 | 從批改室的評分項目回推：資料蒐集完後先盤點，再依 Research Methods、Results、Conclusion、Introduction、Literature Review 的順序寫，附英文句型、特優作品例句與語言快篩。 | <https://lrw-crypto.github.io/essay/guide/english/> |
